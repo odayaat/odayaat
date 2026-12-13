@@ -22,7 +22,7 @@ All-in-one wedding platform built end to end on my own: mobile app (iOS, Android
 ### 🔐 WordPress Vulnerability Scanner (final B.Sc. project)
 Web tool that scans WordPress websites and detects security vulnerabilities (user enumeration, brute force, CORS, directory listing, accessible pages…), with a scan history.
 `Python` `Node.js` `Express` `SQLite`
-👉 [Repository](https://github.com/odayaat/wp-vulnerability2)
+👉 [Repository](https://github.com/odayaat/wp-vulnerability)
 
 ### 🍽️ Restaurant & Pizzeria Online
 Online ordering websites for a restaurant and a pizzeria.
